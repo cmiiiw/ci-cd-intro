@@ -15,12 +15,12 @@ jobs:
       - uses: actions/checkout@v3
       - uses: actions/first-interaction@main
         with:
-          repo-token: ${{ secrets.GITHUB_TOKEN }}
-          issue-message: |
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          issue_message: |
             Hello! Thank you for filing an issue.
 
             Thank you for creating an issue on this repository. The maintainer will triage it and will respond within a few days.
-          pr-message: |
+          pr_message: |
             Hello! Thank you for your contribution.
 
             This repository is in READ ONLY mode. If you're trying to test the workflows, you need to create a fork of this repository to your organisation or personal account before you can run the workflows!
